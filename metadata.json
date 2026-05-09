@@ -1,0 +1,6 @@
+{
+  "name": "Wanher Farms",
+  "description": "Lifestock weight estimation app for cattle, sheep, and goats using body measurements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
